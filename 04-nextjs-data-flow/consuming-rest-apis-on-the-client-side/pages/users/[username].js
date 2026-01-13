@@ -4,23 +4,23 @@ import Link from 'next/link';
 function UserData({ user }) {
   return (
     <div style={{ display: 'flex' }}>
-      <img src={user.profile_picture} alt={user.username} width={150} height={150} />
+      {/* <img src={user.profile_picture} alt={user.username} width={150} height={150} /> */}
       <div>
         <div>
           <b>Username:</b> {user.username}
         </div>
-        <div>
+        {/* <div>
           <b>Full name:</b> {user.first_name} {user.last_name}
-        </div>
+        </div> */}
         <div>
           <b>Email:</b> {user.email}
         </div>
         <div>
-          <b>Company:</b> {user.company}
+          <b>Company:</b> {user.company.name}
         </div>
-        <div>
+        {/* <div>
           <b>Job title:</b> {user.job_title}
-        </div>
+        </div> */}
       </div>
     </div>
   );
@@ -42,6 +42,7 @@ function UserPage({ username }) {
 
   useEffect(async () => {
     const req = await fetch(`/api/singleUser?username=${username}`);
+    // const req = await fetch(`http://127.0.0.1/api/04/users/${username}`);
     const data = await req.json();
 
     setLoading(false);

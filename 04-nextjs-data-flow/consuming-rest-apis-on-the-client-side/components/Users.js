@@ -20,7 +20,8 @@ function Users() {
   const [data, setData] = useState(null);
 
   useEffect(async () => {
-    const req = await fetch('https://api.rwnjs.com/04/users');
+    const req = await fetch('https://rwnjs-api.vercel.app/api/04/users');
+    // const req = await fetch('http://127.0.0.1/api/04/users');
     const users = await req.json();
 
     setLoading(false);

@@ -16,5 +16,7 @@ export default async function handler(req, res) {
     headers: { authorization: API_TOKEN },
   });
 
+  console.log(userReq);
+
   res.status(200).json(userReq.data);
 }

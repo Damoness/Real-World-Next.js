@@ -9,7 +9,7 @@ function MyApp({ Component, pageProps }) {
   return (
     <ChakraProvider>
       <CartContext.Provider value={{ items, setItems }}>
-        <Flex w="full" minH="100vh" bgColor="gray.100">
+        <Flex w="full" minH="100vh" bgColor="gray.100" textColor="gray.700">
           <NavBar />
           <Box maxW="70vw" m="auto">
             <Component {...pageProps} />
